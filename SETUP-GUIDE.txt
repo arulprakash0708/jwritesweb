@@ -1,0 +1,33 @@
+JWRITES QUICK SETUP GUIDE
+
+1. Extract this ZIP.
+2. Open the JWRITES folder.
+3. Open index.html in Chrome to preview the website.
+4. Create your Google Forms.
+5. Copy each form's responder link.
+6. Open index.html in a text editor.
+7. Replace:
+   YOUR_ASSIGNMENT_GOOGLE_FORM_URL
+   YOUR_OBSERVATION_GOOGLE_FORM_URL
+   YOUR_RECORD_GOOGLE_FORM_URL
+   YOUR_ACTIVITY_GOOGLE_FORM_URL
+   YOUR_OTHER_GOOGLE_FORM_URL
+8. Replace YOUR_PHONE_NUMBER with the WhatsApp number including country code, without + or spaces.
+9. Replace YOUR_EMAIL@example.com with Jeeva's email.
+10. Save the file.
+11. Create a GitHub repository named jwrites.
+12. Upload index.html, style.css, script.js and README.md.
+13. Go to Settings > Pages.
+14. Select Deploy from a branch.
+15. Select main and /(root).
+16. Save and wait for GitHub Pages to deploy.
+
+IMPORTANT:
+Do not use the Google Forms EDIT URL.
+Use the published responder URL.
+
+Example:
+https://docs.google.com/forms/d/e/XXXXXXXX/viewform
+
+WhatsApp example:
+https://wa.me/919876543210
